@@ -1,0 +1,8 @@
+services:
+  - type: web
+    name: rvl-store
+    runtime: python
+    repo: https://github.com/FASHI33MAXX/rvl-store
+    plan: free
+    buildCommand: pip install django gunicorn
+    startCommand: django-admin startproject rvl_store . && gunicorn rvl_store.wsgi
